@@ -1,0 +1,3 @@
+data/
+finetune/
+*.local.jsonl
